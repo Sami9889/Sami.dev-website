@@ -439,6 +439,208 @@
         #holiday-close:hover {
             background: rgba(255, 255, 255, 0.4);
         }
+
+        /* Visual polish pass, December 2026. Same layout, sharper finish. */
+        :root {
+            --glow-blue: rgba(0, 123, 255, 0.28);
+            --glow-pink: rgba(255, 0, 128, 0.22);
+            --card-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+            --card-shadow-hover: 0 22px 45px rgba(15, 23, 42, 0.16);
+            --grid-line: rgba(0, 123, 255, 0.07);
+        }
+        [data-theme="dark"] {
+            --glow-blue: rgba(77, 163, 255, 0.35);
+            --glow-pink: rgba(255, 0, 128, 0.30);
+            --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+            --card-shadow-hover: 0 22px 45px rgba(0, 0, 0, 0.65);
+            --grid-line: rgba(77, 163, 255, 0.10);
+        }
+        ::selection { background: var(--accent); color: #ffffff; }
+        nav { backdrop-filter: blur(20px) saturate(1.4); -webkit-backdrop-filter: blur(20px) saturate(1.4); }
+        .logo { background: linear-gradient(90deg, var(--black), var(--accent)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .logo:hover { filter: brightness(1.15); }
+        .nav-links a::after { height: 3px; border-radius: 3px; background: linear-gradient(90deg, #ff0080, #7928ca, var(--accent)); }
+
+        .hero { position: relative; isolation: isolate; }
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: -2rem -1rem;
+            z-index: -1;
+            pointer-events: none;
+            background:
+                radial-gradient(560px 300px at 18% 20%, var(--glow-pink), transparent 65%),
+                radial-gradient(640px 340px at 82% 10%, var(--glow-blue), transparent 65%),
+                linear-gradient(var(--grid-line) 1px, transparent 1px),
+                linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+            background-size: auto, auto, 34px 34px, 34px 34px;
+            -webkit-mask-image: radial-gradient(ellipse 90% 90% at 50% 40%, #000 55%, transparent 100%);
+            mask-image: radial-gradient(ellipse 90% 90% at 50% 40%, #000 55%, transparent 100%);
+            border-radius: 24px;
+        }
+        .hero-content h1 { filter: drop-shadow(0 6px 22px var(--glow-pink)); }
+        .hero-content .tagline { font-weight: 600; color: var(--gray-800); }
+        .hero-content em { color: var(--accent); }
+        .hero-stats {
+            background: linear-gradient(160deg, var(--white), var(--gray-100));
+            border: 1px solid var(--gray-200);
+            border-left: 4px solid var(--accent);
+            border-radius: 14px;
+            box-shadow: var(--card-shadow);
+        }
+        .hero-stats:hover { transform: translateY(-4px); box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--glow-blue); }
+        .stat-number {
+            background: linear-gradient(90deg, #ff0080, #7928ca, var(--accent));
+            -webkit-background-clip: text; background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-stats p span { animation: statusPulse 2.2s ease-in-out infinite; }
+        @keyframes statusPulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.45); }
+            50% { box-shadow: 0 0 0 6px rgba(40, 167, 69, 0); }
+        }
+        .social-links { gap: 0.85rem; }
+        .social-links a { border-radius: 999px; padding: 0.65rem 1.25rem; background: var(--white); }
+        .social-links a:hover { box-shadow: 0 12px 26px var(--glow-blue); }
+
+        .page-header { border-bottom: none; }
+        .page-header h2 {
+            display: inline-block;
+            position: relative;
+            font-size: clamp(1.9rem, 4vw, 2.6rem);
+            letter-spacing: -0.03em;
+            padding-bottom: 0.65rem;
+        }
+        .page-header h2::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            width: 84px;
+            height: 4px;
+            border-radius: 4px;
+            transform: translateX(-50%);
+            background: linear-gradient(90deg, #ff0080, #7928ca, var(--accent), var(--success));
+            box-shadow: 0 4px 14px var(--glow-blue);
+        }
+
+        .projects-grid { perspective: 1200px; }
+        .project-card {
+            --card-accent: var(--accent);
+            border-radius: 16px;
+            background: linear-gradient(165deg, var(--white) 55%, var(--gray-100));
+            box-shadow: var(--card-shadow);
+            animation: cardIn 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
+        }
+        .projects-grid .project-card:nth-child(1) { --card-accent: #007bff; animation-delay: 0.05s; }
+        .projects-grid .project-card:nth-child(2) { --card-accent: #7928ca; animation-delay: 0.14s; }
+        .projects-grid .project-card:nth-child(3) { --card-accent: #ff0080; animation-delay: 0.23s; }
+        .projects-grid .project-card:nth-child(4) { --card-accent: #28a745; animation-delay: 0.32s; }
+        @keyframes cardIn {
+            from { opacity: 0; transform: translateY(26px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .project-card::before {
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--card-accent), #7928ca, #ff0080);
+            background-size: 200% 100%;
+            opacity: 0.85;
+            transition: opacity 0.3s ease, background-position 0.6s ease;
+        }
+        .project-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(420px 200px at 50% -60px, var(--glow-blue), transparent 70%);
+            opacity: 0;
+            transition: opacity 0.35s ease;
+        }
+        .project-card:hover {
+            border-color: var(--card-accent);
+            transform: translateY(-8px);
+            box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--card-accent), 0 18px 40px var(--glow-blue);
+        }
+        .project-card:hover::before { opacity: 1; background-position: 100% 0; }
+        .project-card:hover::after { opacity: 1; }
+        .project-date {
+            display: inline-block;
+            font-family: var(--mono-font);
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: none;
+            letter-spacing: 0.01em;
+            color: var(--card-accent);
+            background: var(--gray-100);
+            border: 1px solid var(--gray-300);
+            border-radius: 999px;
+            padding: 0.32rem 0.8rem;
+            margin-bottom: 1rem;
+        }
+        .project-card h3 { font-size: 1.65rem; letter-spacing: -0.02em; }
+        .project-card p:has(> strong) {
+            background: var(--gray-100);
+            border-left: 3px solid var(--card-accent);
+            border-radius: 0 10px 10px 0;
+            padding: 0.85rem 1rem;
+            font-size: 0.95rem;
+        }
+        .tag { border-radius: 999px; padding: 0.3rem 0.8rem; background: var(--white); }
+        .tag:hover { transform: translateY(-2px); box-shadow: 0 8px 18px var(--glow-blue); }
+        .project-links a { border-radius: 999px; padding: 0.55rem 1.15rem; }
+        .project-links a:hover { box-shadow: 0 12px 26px var(--glow-blue); }
+
+        .timeline::before {
+            width: 3px;
+            border-radius: 3px;
+            background: linear-gradient(180deg, #ff0080, #7928ca, var(--accent), var(--success));
+            box-shadow: 0 0 12px var(--glow-blue);
+        }
+        .timeline-dot {
+            width: 16px; height: 16px;
+            left: calc(-2.4rem - 1px);
+            box-shadow: 0 0 0 2px var(--accent), 0 0 14px var(--glow-blue);
+        }
+        .timeline-dot.active { animation: statusPulse 2.2s ease-in-out infinite; }
+        .timeline-content {
+            border-radius: 16px;
+            background: linear-gradient(165deg, var(--white) 55%, var(--gray-100));
+            box-shadow: var(--card-shadow);
+        }
+        .timeline-content:hover {
+            transform: translateX(6px) translateY(-2px);
+            box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--glow-blue);
+        }
+        .timeline-date {
+            display: inline-block;
+            font-family: var(--mono-font);
+            background: var(--gray-100);
+            border: 1px solid var(--gray-300);
+            border-radius: 999px;
+            padding: 0.28rem 0.75rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .skill-category, .about-info, .contact-section { border-radius: 16px; box-shadow: var(--card-shadow); }
+        .skill-category:hover { box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--glow-blue); }
+        a:focus-visible, button:focus-visible, .nav-links a:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px;
+            border-radius: 6px;
+        }
+        #theme-toggle:hover { box-shadow: 0 8px 20px var(--glow-blue); }
+
+        @media (max-width: 768px) {
+            .hero::before { inset: -1rem -0.5rem; }
+            .project-card:hover, .timeline-content:hover { transform: none; }
+            .project-card { padding: 1.5rem; }
+            .timeline-content { padding: 1.5rem; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .project-card, .hero-stats p span, .timeline-dot.active { animation: none !important; animation-delay: 0s !important; }
+            .project-card:hover, .hero-stats:hover, .timeline-content:hover, .tag:hover { transform: none; }
+        }
     </style>
 </head>
 <body>
@@ -638,6 +840,122 @@
                         <div class="timeline-tags"><span class="tag">Twitch</span><span class="tag">Weekends</span></div>
                     </div>
                 </div>
+            </div>
+
+            <div class="page-header" style="margin-top: 3rem;">
+                <h2>How CPU64 actually works</h2>
+                <p class="page-subtitle">No processor off the shelf. The logic chips are the processor.</p>
+            </div>
+
+            <p style="color: var(--gray-700); line-height: 1.7; max-width: 760px; margin: 0 auto 2rem;">Most computers have one chip in the middle doing the thinking. CPU64 does not. I designed the thinking part myself, out of 74 series logic chips, the same family of chips people built computers from before processors came in one package. It is slower than a modern PC and I know that. That was never the point. The point is I can point at every part of it and say what it does, because I put it there.</p>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <p class="project-date">The maths</p>
+                    <h3>Logic chips do the work</h3>
+                    <p>Adding, comparing, deciding what happens next. All of it happens in plain logic chips wired together on the board. There is no hidden processor helping. If CPU64 works out an answer, the chips on that board worked it out.</p>
+                    <div class="project-tags"><span class="tag">74 series</span><span class="tag">64 bit</span></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">The software</p>
+                    <h3>Its own instruction set</h3>
+                    <p>CPU64 does not run Windows, Linux or normal PC programs. It has its own instruction set, which means software has to be written for this CPU and nothing else. It runs its own OS. That sounds like a limitation. It is also the whole idea.</p>
+                    <div class="project-tags"><span class="tag">Custom ISA</span><span class="tag">Own OS</span></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">Memory and screen</p>
+                    <h3>16 MB of SRAM, 320 x 240 out</h3>
+                    <p>The CPU side has 16 MB of SRAM. The picture it puts out is 320 x 240 over VGA. Small numbers compared to a phone. Plenty for the games and programs I want to write for it, and every byte of it is accounted for.</p>
+                    <div class="project-tags"><span class="tag">16 MB SRAM</span><span class="tag">VGA</span></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">The second board</p>
+                    <h3>The Pi only handles IO</h3>
+                    <p>There is a carrier board, 404 x 650 mm, with a Pi module on it. It handles the boring modern stuff like USB, HDMI and Ethernet. It does not run the computer. CPU64 is the main computer. The Pi is just how it talks to the outside world.</p>
+                    <div class="project-tags"><span class="tag">Carrier board</span><span class="tag">USB, HDMI, Ethernet</span></div>
+                </article>
+            </div>
+
+            <p style="text-align: center; color: var(--gray-600); margin-top: 2rem;">The mainboard is 404 x 641 mm, 6 layers, design finished 31 October 2026. It will cost about US$2,000 to get made. Fabrication quotes are under review now. It is designed, not built yet, and I will not pretend otherwise.</p>
+
+            <div class="page-header" style="margin-top: 3rem;">
+                <h2>What NEXUS does</h2>
+                <p class="page-subtitle">A game engine that does not charge you for using it.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <p class="project-date">The price</p>
+                    <h3>Free to use</h3>
+                    <p>Big engines are free right up until your game makes money, then they want a cut or a licence fee. NEXUS ENGINE is free to use, full stop. I built it for people who want to make a game without paying for the tool first. The source stays closed. The installers are public.</p>
+                    <div class="project-tags"><span class="tag">Free to use</span><span class="tag">Closed source</span></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">The graphics</p>
+                    <h3>Runs without a big GPU</h3>
+                    <p>The graphics run on a C++ software rasterizer I wrote from scratch. The CPU draws the scene, so you do not need an expensive graphics card to make or play something. My own PC is old and small. If it runs well for me, it runs well for most people.</p>
+                    <div class="project-tags"><span class="tag">C++</span><span class="tag">Software rasterizer</span></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">Get it</p>
+                    <h3>Windows, macOS and Linux</h3>
+                    <p>Version 1.0.0 is out now with installers for Windows, macOS and Linux. Download it, make something, tell me what broke. That feedback is how it gets better.</p>
+                    <div class="project-tags"><span class="tag">v1.0.0</span><span class="tag">3 platforms</span></div>
+                    <div class="project-links"><a href="https://github.com/Sami9889/NEXUS" target="_blank" rel="noopener noreferrer">Get NEXUS on GitHub</a></div>
+                </article>
+            </div>
+
+            <div class="page-header" style="margin-top: 3rem;">
+                <h2>My setup</h2>
+                <p class="page-subtitle">Everything on this page was made on this.</p>
+                <p style="font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; margin-top: 1.25rem;">Yes, the PC sucks. But it works fine.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>My PC is an HP EliteDesk 800 G1 small form factor machine. It is an old office computer, not a gaming rig. The processor is an i5-4590, it has 16 GB of DDR3 RAM, and storage is a 500 GB hard drive, not an SSD. It runs Windows 10.</p>
+                    <p>There are two low profile graphics cards in it, a GT 730 and a Radeon R5 430, because that is what fits in the case. It is slow sometimes. Renders take a while. I work around it.</p>
+                    <p>I also use an iPad for calls and for SSH into my machines when I am not at my desk. That is the whole setup. No studio, no expensive gear. If the work is good, it is not because the computer was.</p>
+                </div>
+                <aside class="about-info">
+                    <h3>The machine</h3>
+                    <div class="info-item"><span class="info-label">PC</span><span class="info-value">HP EliteDesk 800 G1 SFF</span></div>
+                    <div class="info-item"><span class="info-label">CPU</span><span class="info-value">Intel Core i5-4590</span></div>
+                    <div class="info-item"><span class="info-label">RAM</span><span class="info-value">16 GB DDR3</span></div>
+                    <div class="info-item"><span class="info-label">Graphics</span><span class="info-value">GT 730, Radeon R5 430</span></div>
+                    <div class="info-item"><span class="info-label">Storage</span><span class="info-value">500 GB hard drive</span></div>
+                    <div class="info-item"><span class="info-label">OS</span><span class="info-value">Windows 10</span></div>
+                    <div class="info-item"><span class="info-label">Also</span><span class="info-value">iPad, for calls and SSH</span></div>
+                </aside>
+            </div>
+
+            <div class="page-header" style="margin-top: 3rem;">
+                <h2>Work with me</h2>
+                <p class="page-subtitle">I take on real jobs, and I do them properly.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I build websites and web apps, Minecraft plugins, and API integrations. I also do technical support and troubleshooting when something is broken and nobody knows why.</p>
+                    <p>How it works: you tell me what you need, I give you a quote before I start, and there are no surprise costs after. When I hand the work over, it comes with docs that explain how it works, so you are not stuck guessing or paying me again just to use it.</p>
+                    <p>I am a registered business with an ABN, so invoices are done properly. I fit the work around school and I still deliver on time. If I cannot do something, I will tell you straight instead of wasting your time.</p>
+                    <div class="social-links">
+                        <a href="mailto:hello@sami-s.dev" aria-label="Email Sami about a job">Email hello@sami-s.dev</a>
+                    </div>
+                </div>
+                <aside class="about-info">
+                    <h3>Elsewhere</h3>
+                    <div class="info-item"><span class="info-label">GitHub</span><span class="info-value"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">Sami9889</a></span></div>
+                    <div class="info-item"><span class="info-label">Twitch</span><span class="info-value"><a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer">samithecoder988</a></span></div>
+                    <div class="info-item"><span class="info-label">Streams</span><span class="info-value">Sat and Sun, 6pm to 8pm Melbourne</span></div>
+                    <div class="info-item"><span class="info-label">Discord</span><span class="info-value">sami9889</span></div>
+                    <div class="info-item"><span class="info-label">Email</span><span class="info-value"><a href="mailto:hello@sami-s.dev">hello@sami-s.dev</a></span></div>
+                </aside>
             </div>
         </main>
 
