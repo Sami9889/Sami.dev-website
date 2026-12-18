@@ -641,6 +641,20 @@
             .project-card, .hero-stats p span, .timeline-dot.active { animation: none !important; animation-delay: 0s !important; }
             .project-card:hover, .hero-stats:hover, .timeline-content:hover, .tag:hover { transform: none; }
         }
+
+        /* Footer sits inside .container, so pull its background out to the
+           container edges and pad the inner content back in line with the
+           rest of the page. */
+        .footer { margin-left: -40px; margin-right: -40px; }
+        .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; }
+        @media (max-width: 768px) {
+            .footer { margin-left: -20px; margin-right: -20px; }
+            .footer-inner { padding: 0 20px; }
+        }
+        @media (max-width: 480px) {
+            .footer { margin-left: -16px; margin-right: -16px; }
+            .footer-inner { padding: 0 16px; }
+        }
     </style>
 </head>
 <body>
@@ -1693,7 +1707,7 @@ The more details you provide, the better I can understand your needs and provide
         </section>
 
         <footer class="footer">
-            <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="footer-inner">
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; text-align: left;">
                     <div>
                         <h3 style="margin-bottom: 1rem; font-size: 1.2rem; color: var(--black); font-weight: 600;">Samrath Singh</h3>
@@ -1705,18 +1719,18 @@ The more details you provide, the better I can understand your needs and provide
                     <div>
                         <h3 style="margin-bottom: 1rem; font-size: 1.2rem; color: var(--black); font-weight: 600;">Legal</h3>
                         <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                            <a href="/privacy.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Privacy Policy</a>
-                            <a href="/terms.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Terms of Service</a>
+                            <a href="/privacy.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Privacy Policy</a>
+                            <a href="/terms.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Terms of Service</a>
                         </div>
                     </div>
                     
                     <div>
                         <h3 style="margin-bottom: 1rem; font-size: 1.2rem; color: var(--black); font-weight: 600;">Links</h3>
                         <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                            <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">GitHub Projects</a>
-                            <a href="https://www.linkedin.com/in/samrath-singh-400705297" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">LinkedIn</a>
-                            <a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Twitch</a>
-                            <a href="https://www.dubby.gg/discount/SAMI9889?ref=doihgpyc" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Dubby, code SAMI9889 for 10% off</a>
+                            <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">GitHub Projects</a>
+                            <a href="https://www.linkedin.com/in/samrath-singh-400705297" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">LinkedIn</a>
+                            <a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Twitch</a>
+                            <a href="https://www.dubby.gg/discount/SAMI9889?ref=doihgpyc" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Dubby, code SAMI9889 for 10% off</a>
                         </div>
                     </div>
                 </div>
