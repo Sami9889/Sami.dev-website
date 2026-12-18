@@ -18,7 +18,7 @@
 
   <title>Samrath "Sami" Singh, Full-Stack Developer</title>
 
-  <meta name="description" content="Samrath 'Sami' Singh is a developer from Melbourne, Australia. I build websites, web apps, Minecraft plugins, Shopify stores, and 3D printing projects.">
+  <meta name="description" content="Samrath 'Sami' Singh is an independent software engineer from Melbourne, Australia, building CPU64, a custom 64 bit CPU, and NEXUS ENGINE, a free to use game engine.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Samrath Singh">
   <meta name="creator" content="Samrath Singh">
@@ -75,7 +75,7 @@
     "url": "https://sami-s.dev",
     "image": "https://github.com/Sami9889.png",
     "jobTitle": "Full-Stack Developer",
-    "description": "Samrath 'Sami' Singh is an independent software engineer and tech creator based in Point Cook, Melbourne, Australia. He builds websites, apps, and games, runs 3DPrintzAU and Procoders Coding Service, and is building Tiny-Unity, a free open-source game engine.",
+    "description": "Samrath 'Sami' Singh is an independent software engineer and tech creator based in Point Cook, Melbourne, Australia. He builds websites, apps, and games, runs 3DPrintzAU and Procoders Coding Service, and is building NEXUS ENGINE, a free to use game engine.",
     "email": "hello@sami-s.dev",
     "address": {
       "@type": "PostalAddress",
@@ -532,6 +532,47 @@
                     </div>
                 </aside>
             </div>
+
+            <div class="page-header" style="margin-top: 1rem;">
+                <h2>Things I am building</h2>
+                <p class="page-subtitle">Hardware, engines and tools. I follow an idea until it runs.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <p class="project-date">What if a CPU was just logic chips?</p>
+                    <h3>CPU64</h3>
+                    <p>A fully custom 64 bit computer built from discrete 74 series logic, designed in KiCad. The mainboard alone is 404 x 641 mm across 6 layers and costs about US$2,000 to fabricate, with its own instruction set and operating system. A Raspberry Pi module sits on a carrier board only as the IO bridge, the CPU does the computing. Design is done, fabrication is next.</p>
+                    <div class="project-tags"><span class="tag">KiCad</span><span class="tag">74 series logic</span><span class="tag">Custom ISA</span></div>
+                    <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">What if Unity did not cost anything?</p>
+                    <h3>NEXUS ENGINE</h3>
+                    <p>A free to use game engine with a C++ software rasterizer at its core, so rendering does not depend on a big GPU. Installers are out for Windows, macOS and Linux, and the engine is free for anyone to build games with.</p>
+                    <div class="project-tags"><span class="tag">C++</span><span class="tag">Game engine</span><span class="tag">Windows, macOS, Linux</span></div>
+                    <div class="project-links"><a href="https://github.com/Sami9889/NEXUS" target="_blank" rel="noopener noreferrer">Get NEXUS</a></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">What if the CPU drew every pixel?</p>
+                    <h3>Software Rasterizer</h3>
+                    <p>A renderer written from scratch in C++, no GPU involved. It draws realistic, opaque water and full 3D scenes in software, and I keep pushing the quality up instead of cutting corners to make the file smaller.</p>
+                    <div class="project-tags"><span class="tag">C++</span><span class="tag">Graphics</span><span class="tag">From scratch</span></div>
+                    <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-date">What if a Slack bot actually answered?</p>
+                    <h3>The Gremlin</h3>
+                    <p>A bot living in my Hack Club Slack channel that gives a real answer to any question in thread, in a few short lines, instead of dodging with a joke. It runs on free models through GitHub Actions, and admin commands are locked to me.</p>
+                    <div class="project-tags"><span class="tag">Slack</span><span class="tag">GitHub Actions</span><span class="tag">Hack Club</span></div>
+                    <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+                </article>
+            </div>
+
+            <p style="text-align: center; color: var(--gray-600); margin-top: 2rem;">This site gets about 4,100 unique visitors and 83,000 requests a month. The rest of my work is on <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">GitHub</a>.</p>
         </main>
 
         <section class="page" id="about">
@@ -605,20 +646,14 @@
             
             <div class="skills-grid">
                 <article class="skill-category">
-                    <h3><span aria-hidden="true">💻</span> Programming Languages</h3>
+                    <h3>Programming Languages</h3>
                     <ul class="skill-list">
-                        <li>🌐 HTML & CSS</li>
-                        <li>⚡ JavaScript</li>
-                        <li>🐍 Python</li>
-                        <li>🐘 PHP</li>
-                        <li>📋 JSON & YAML</li>
+                        <li>HTML & CSS</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>PHP</li>
+                        <li>JSON & YAML</li>
                     </ul>
-                    <div class="skill-progress">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill advanced" data-progress="90"></div>
-                        </div>
-                        <div class="skill-level advanced">Proficient - 90%</div>
-                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -628,21 +663,15 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3><span aria-hidden="true">🌐</span> Web & APIs</h3>
+                    <h3>Web & APIs</h3>
                     <ul class="skill-list">
-                        <li>🔌 REST APIs</li>
-                        <li>📡 WebSockets</li>
-                        <li>🔐 HTTP/HTTPS Protocols</li>
-                        <li>🎨 Bootstrap Framework</li>
-                        <li>☁️ Cloudflare Workers</li>
-                        <li>⚙️ NGINX</li>
+                        <li>REST APIs</li>
+                        <li>WebSockets</li>
+                        <li>HTTP/HTTPS Protocols</li>
+                        <li>Bootstrap Framework</li>
+                        <li>Cloudflare Workers</li>
+                        <li>NGINX</li>
                     </ul>
-                    <div class="skill-progress">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill advanced" data-progress="85"></div>
-                        </div>
-                        <div class="skill-level advanced">Proficient - 85%</div>
-                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -652,21 +681,15 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3><span aria-hidden="true">🛠️</span> Development Tools</h3>
+                    <h3>Development Tools</h3>
                     <ul class="skill-list">
-                        <li>📝 Visual Studio Code</li>
-                        <li>🔗 GitHub & Git</li>
-                        <li>📮 Postman (API Testing)</li>
-                        <li>💡 Replit Online IDE</li>
-                        <li>📁 FTP & cPanel</li>
-                        <li>📄 Markdown</li>
+                        <li>Visual Studio Code</li>
+                        <li>GitHub & Git</li>
+                        <li>Postman (API Testing)</li>
+                        <li>Replit Online IDE</li>
+                        <li>FTP & cPanel</li>
+                        <li>Markdown</li>
                     </ul>
-                    <div class="skill-progress">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill intermediate" data-progress="80"></div>
-                        </div>
-                        <div class="skill-level">Experienced - 80%</div>
-                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -676,20 +699,14 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3><span aria-hidden="true">🔒</span> Infrastructure & Security</h3>
+                    <h3>Infrastructure & Security</h3>
                     <ul class="skill-list">
-                        <li>☁️ Cloudflare DNS & SSL</li>
-                        <li>🛡️ Data Privacy Principles</li>
-                        <li>🔑 Access Controls</li>
-                        <li>🔐 Cybersecurity Basics</li>
-                        <li>💻 Windows, macOS, iOS, Linux</li>
+                        <li>Cloudflare DNS & SSL</li>
+                        <li>Data Privacy Principles</li>
+                        <li>Access Controls</li>
+                        <li>Cybersecurity Basics</li>
+                        <li>Windows, macOS, iOS, Linux</li>
                     </ul>
-                    <div class="skill-progress">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill" data-progress="70"></div>
-                        </div>
-                        <div class="skill-level">Competent - 70%</div>
-                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -699,20 +716,14 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3><span aria-hidden="true">💾</span> Data & Databases</h3>
+                    <h3>Data & Databases</h3>
                     <ul class="skill-list">
-                        <li>📊 SQL Queries</li>
-                        <li>📋 JSON & YAML Data</li>
-                        <li>📈 CSV Handling</li>
-                        <li>📉 Data Analysis</li>
-                        <li>⚡ Performance Metrics</li>
+                        <li>SQL Queries</li>
+                        <li>JSON & YAML Data</li>
+                        <li>CSV Handling</li>
+                        <li>Data Analysis</li>
+                        <li>Performance Metrics</li>
                     </ul>
-                    <div class="skill-progress">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill" data-progress="75"></div>
-                        </div>
-                        <div class="skill-level">Competent - 75%</div>
-                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -722,21 +733,15 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3><span aria-hidden="true">🎯</span> Professional Skills</h3>
+                    <h3>Professional Skills</h3>
                     <ul class="skill-list">
-                        <li>📝 Requirements Gathering</li>
-                        <li>🧪 System Testing</li>
-                        <li>📚 Technical Documentation</li>
-                        <li>💬 Client Support</li>
-                        <li>🔄 Agile Methodologies</li>
-                        <li>🧩 Problem Solving</li>
+                        <li>Requirements Gathering</li>
+                        <li>System Testing</li>
+                        <li>Technical Documentation</li>
+                        <li>Client Support</li>
+                        <li>Agile Methodologies</li>
+                        <li>Problem Solving</li>
                     </ul>
-                    <div class="skill-progress">
-                        <div class="skill-progress-bar">
-                            <div class="skill-progress-fill intermediate" data-progress="85"></div>
-                        </div>
-                        <div class="skill-level">Experienced - 85%</div>
-                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
