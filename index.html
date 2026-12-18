@@ -481,24 +481,30 @@
         .hero-content h1 { filter: drop-shadow(0 6px 22px var(--glow-pink)); }
         .hero-content .tagline { font-weight: 600; color: var(--gray-800); }
         .hero-content em { color: var(--accent); }
-        .hero-stats {
-            background: linear-gradient(160deg, var(--white), var(--gray-100));
-            border: 1px solid var(--gray-200);
-            border-left: 4px solid var(--accent);
-            border-radius: 14px;
-            box-shadow: var(--card-shadow);
+        .hero-glance {
+            border-left: 3px solid var(--accent);
+            padding: 0.25rem 0 0.25rem 1.25rem;
         }
-        .hero-stats:hover { transform: translateY(-4px); box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--glow-blue); }
-        .stat-number {
-            background: linear-gradient(90deg, #ff0080, #7928ca, var(--accent));
-            -webkit-background-clip: text; background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .hero-glance h3 {
+            font-family: var(--mono-font);
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--gray-600);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 0.5rem;
         }
-        .hero-stats p span { animation: statusPulse 2.2s ease-in-out infinite; }
-        @keyframes statusPulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.45); }
-            50% { box-shadow: 0 0 0 6px rgba(40, 167, 69, 0); }
+        .hero-glance ul { list-style: none; }
+        .hero-glance li {
+            font-size: 0.95rem;
+            color: var(--gray-800);
+            line-height: 1.5;
+            padding: 0.55rem 0;
+            border-bottom: 1px solid var(--gray-200);
         }
+        .hero-glance li:last-child { border-bottom: none; padding-bottom: 0; }
+        .hero-glance strong { color: var(--black); font-weight: 600; }
+        .hero-glance .glance-available { color: var(--success); font-weight: 600; }
         .social-links { gap: 0.85rem; }
         .social-links a { border-radius: 999px; padding: 0.65rem 1.25rem; background: var(--white); }
         .social-links a:hover { box-shadow: 0 12px 26px var(--glow-blue); }
@@ -603,6 +609,10 @@
             box-shadow: 0 0 0 2px var(--accent), 0 0 14px var(--glow-blue);
         }
         .timeline-dot.active { animation: statusPulse 2.2s ease-in-out infinite; }
+        @keyframes statusPulse {
+            0%, 100% { box-shadow: 0 0 0 2px var(--accent), 0 0 0 0 rgba(0, 123, 255, 0.35); }
+            50% { box-shadow: 0 0 0 2px var(--accent), 0 0 0 7px rgba(0, 123, 255, 0); }
+        }
         .timeline-content {
             border-radius: 16px;
             background: linear-gradient(165deg, var(--white) 55%, var(--gray-100));
@@ -638,8 +648,8 @@
             .timeline-content { padding: 1.5rem; }
         }
         @media (prefers-reduced-motion: reduce) {
-            .project-card, .hero-stats p span, .timeline-dot.active { animation: none !important; animation-delay: 0s !important; }
-            .project-card:hover, .hero-stats:hover, .timeline-content:hover, .tag:hover { transform: none; }
+            .project-card, .timeline-dot.active { animation: none !important; animation-delay: 0s !important; }
+            .project-card:hover, .timeline-content:hover, .tag:hover { transform: none; }
         }
 
         /* Footer sits inside .container, so pull its background out to the
@@ -722,31 +732,15 @@
                         <a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer" aria-label="Watch on Twitch">Twitch</a>
                     </div>
                 </div>
-                <aside class="hero-stats">
-                    <h3>At a glance</h3>
-                    <div class="stat-item">
-                        <span class="stat-number">4</span>
-                        <span class="stat-label">Years coding, since 2022</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">44</span>
-                        <span class="stat-label">Public repos on GitHub</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">Year 9</span>
-                        <span class="stat-label">At school in Melbourne, building after hours</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">ABN</span>
-                        <span class="stat-label">72 925 087 373, registered at 14</span>
-                    </div>
-                    <div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 2px solid var(--gray-200);">
-                        <p style="font-size: 0.85rem; color: var(--gray-600); margin: 0 0 0.5rem 0;">Status</p>
-                        <p style="font-size: 0.95rem; color: var(--success); font-weight: 600; margin: 0;">
-                            <span style="display: inline-block; width: 8px; height: 8px; background: var(--success); border-radius: 50%; margin-right: 6px;"></span>
-                            Available for Work
-                        </p>
-                    </div>
+                <aside class="hero-glance">
+                    <h3>The short version</h3>
+                    <ul>
+                        <li>Coding since <strong>2022</strong></li>
+                        <li><strong>44</strong> public repos on GitHub</li>
+                        <li><strong>Year 9</strong> in Melbourne, building after hours</li>
+                        <li>ABN <strong>72 925 087 373</strong>, registered at 14</li>
+                        <li class="glance-available">Available for work</li>
+                    </ul>
                 </aside>
             </div>
 
