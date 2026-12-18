@@ -18,7 +18,7 @@
 
   <title>Samrath "Sami" Singh, Full-Stack Developer</title>
 
-  <meta name="description" content="Samrath 'Sami' Singh is an independent software engineer from Melbourne, Australia, building CPU64, a custom 64 bit CPU, and NEXUS ENGINE, a free to use game engine.">
+  <meta name="description" content="Samrath 'Sami' Singh is a developer from Melbourne, Australia. I build websites, web apps, Minecraft plugins, Shopify stores, and 3D printing projects.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Samrath Singh">
   <meta name="creator" content="Samrath Singh">
@@ -75,7 +75,7 @@
     "url": "https://sami-s.dev",
     "image": "https://github.com/Sami9889.png",
     "jobTitle": "Full-Stack Developer",
-    "description": "Samrath 'Sami' Singh is an independent software engineer and tech creator based in Point Cook, Melbourne, Australia. He builds websites, apps, and games, runs 3DPrintzAU and Procoders Coding Service, and is building NEXUS ENGINE, a free to use game engine.",
+    "description": "Samrath 'Sami' Singh is an independent software engineer and tech creator based in Point Cook, Melbourne, Australia. He builds websites, apps, and games, runs 3DPrintzAU and Procoders Coding Service, and is building Tiny-Unity, a free open-source game engine.",
     "email": "hello@sami-s.dev",
     "address": {
       "@type": "PostalAddress",
@@ -439,232 +439,6 @@
         #holiday-close:hover {
             background: rgba(255, 255, 255, 0.4);
         }
-
-        /* Visual polish pass, December 2026. Same layout, sharper finish. */
-        :root {
-            --glow-blue: rgba(0, 123, 255, 0.28);
-            --glow-pink: rgba(255, 0, 128, 0.22);
-            --card-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
-            --card-shadow-hover: 0 22px 45px rgba(15, 23, 42, 0.16);
-            --grid-line: rgba(0, 123, 255, 0.07);
-        }
-        [data-theme="dark"] {
-            --glow-blue: rgba(77, 163, 255, 0.35);
-            --glow-pink: rgba(255, 0, 128, 0.30);
-            --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-            --card-shadow-hover: 0 22px 45px rgba(0, 0, 0, 0.65);
-            --grid-line: rgba(77, 163, 255, 0.10);
-        }
-        ::selection { background: var(--accent); color: #ffffff; }
-        nav { backdrop-filter: blur(20px) saturate(1.4); -webkit-backdrop-filter: blur(20px) saturate(1.4); }
-        .logo { background: linear-gradient(90deg, var(--black), var(--accent)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-        .logo:hover { filter: brightness(1.15); }
-        .nav-links a::after { height: 3px; border-radius: 3px; background: linear-gradient(90deg, #ff0080, #7928ca, var(--accent)); }
-
-        .hero { position: relative; isolation: isolate; }
-        .hero::before {
-            content: '';
-            position: absolute;
-            inset: -2rem -1rem;
-            z-index: -1;
-            pointer-events: none;
-            background:
-                radial-gradient(560px 300px at 18% 20%, var(--glow-pink), transparent 65%),
-                radial-gradient(640px 340px at 82% 10%, var(--glow-blue), transparent 65%),
-                linear-gradient(var(--grid-line) 1px, transparent 1px),
-                linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-            background-size: auto, auto, 34px 34px, 34px 34px;
-            -webkit-mask-image: radial-gradient(ellipse 90% 90% at 50% 40%, #000 55%, transparent 100%);
-            mask-image: radial-gradient(ellipse 90% 90% at 50% 40%, #000 55%, transparent 100%);
-            border-radius: 24px;
-        }
-        .hero-content h1 { filter: drop-shadow(0 6px 22px var(--glow-pink)); }
-        .hero-content .tagline { font-weight: 600; color: var(--gray-800); }
-        .hero-content em { color: var(--accent); }
-        .hero-glance {
-            border-left: 3px solid var(--accent);
-            padding: 0.25rem 0 0.25rem 1.25rem;
-        }
-        .hero-glance h3 {
-            font-family: var(--mono-font);
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--gray-600);
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            margin-bottom: 0.5rem;
-        }
-        .hero-glance ul { list-style: none; }
-        .hero-glance li {
-            font-size: 0.95rem;
-            color: var(--gray-800);
-            line-height: 1.5;
-            padding: 0.55rem 0;
-            border-bottom: 1px solid var(--gray-200);
-        }
-        .hero-glance li:last-child { border-bottom: none; padding-bottom: 0; }
-        .hero-glance strong { color: var(--black); font-weight: 600; }
-        .hero-glance .glance-available { color: var(--success); font-weight: 600; }
-        .social-links { gap: 0.85rem; }
-        .social-links a { border-radius: 999px; padding: 0.65rem 1.25rem; background: var(--white); }
-        .social-links a:hover { box-shadow: 0 12px 26px var(--glow-blue); }
-
-        .page-header { border-bottom: none; }
-        .page-header h2 {
-            display: inline-block;
-            position: relative;
-            font-size: clamp(1.9rem, 4vw, 2.6rem);
-            letter-spacing: -0.03em;
-            padding-bottom: 0.65rem;
-        }
-        .page-header h2::after {
-            content: '';
-            position: absolute;
-            left: 50%;
-            bottom: 0;
-            width: 84px;
-            height: 4px;
-            border-radius: 4px;
-            transform: translateX(-50%);
-            background: linear-gradient(90deg, #ff0080, #7928ca, var(--accent), var(--success));
-            box-shadow: 0 4px 14px var(--glow-blue);
-        }
-
-        .projects-grid { perspective: 1200px; }
-        .project-card {
-            --card-accent: var(--accent);
-            border-radius: 16px;
-            background: linear-gradient(165deg, var(--white) 55%, var(--gray-100));
-            box-shadow: var(--card-shadow);
-            animation: cardIn 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
-        }
-        .projects-grid .project-card:nth-child(1) { --card-accent: #007bff; animation-delay: 0.05s; }
-        .projects-grid .project-card:nth-child(2) { --card-accent: #7928ca; animation-delay: 0.14s; }
-        .projects-grid .project-card:nth-child(3) { --card-accent: #ff0080; animation-delay: 0.23s; }
-        .projects-grid .project-card:nth-child(4) { --card-accent: #28a745; animation-delay: 0.32s; }
-        @keyframes cardIn {
-            from { opacity: 0; transform: translateY(26px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .project-card::before {
-            width: 100%;
-            height: 4px;
-            background: linear-gradient(90deg, var(--card-accent), #7928ca, #ff0080);
-            background-size: 200% 100%;
-            opacity: 0.85;
-            transition: opacity 0.3s ease, background-position 0.6s ease;
-        }
-        .project-card::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            background: radial-gradient(420px 200px at 50% -60px, var(--glow-blue), transparent 70%);
-            opacity: 0;
-            transition: opacity 0.35s ease;
-        }
-        .project-card:hover {
-            border-color: var(--card-accent);
-            transform: translateY(-8px);
-            box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--card-accent), 0 18px 40px var(--glow-blue);
-        }
-        .project-card:hover::before { opacity: 1; background-position: 100% 0; }
-        .project-card:hover::after { opacity: 1; }
-        .project-date {
-            display: inline-block;
-            font-family: var(--mono-font);
-            font-size: 0.78rem;
-            font-weight: 600;
-            text-transform: none;
-            letter-spacing: 0.01em;
-            color: var(--card-accent);
-            background: var(--gray-100);
-            border: 1px solid var(--gray-300);
-            border-radius: 999px;
-            padding: 0.32rem 0.8rem;
-            margin-bottom: 1rem;
-        }
-        .project-card h3 { font-size: 1.65rem; letter-spacing: -0.02em; }
-        .project-card p:has(> strong) {
-            background: var(--gray-100);
-            border-left: 3px solid var(--card-accent);
-            border-radius: 0 10px 10px 0;
-            padding: 0.85rem 1rem;
-            font-size: 0.95rem;
-        }
-        .tag { border-radius: 999px; padding: 0.3rem 0.8rem; background: var(--white); }
-        .tag:hover { transform: translateY(-2px); box-shadow: 0 8px 18px var(--glow-blue); }
-        .project-links a { border-radius: 999px; padding: 0.55rem 1.15rem; }
-        .project-links a:hover { box-shadow: 0 12px 26px var(--glow-blue); }
-
-        .timeline::before {
-            width: 3px;
-            border-radius: 3px;
-            background: linear-gradient(180deg, #ff0080, #7928ca, var(--accent), var(--success));
-            box-shadow: 0 0 12px var(--glow-blue);
-        }
-        .timeline-dot {
-            width: 16px; height: 16px;
-            left: calc(-2.4rem - 1px);
-            box-shadow: 0 0 0 2px var(--accent), 0 0 14px var(--glow-blue);
-        }
-        .timeline-dot.active { animation: statusPulse 2.2s ease-in-out infinite; }
-        @keyframes statusPulse {
-            0%, 100% { box-shadow: 0 0 0 2px var(--accent), 0 0 0 0 rgba(0, 123, 255, 0.35); }
-            50% { box-shadow: 0 0 0 2px var(--accent), 0 0 0 7px rgba(0, 123, 255, 0); }
-        }
-        .timeline-content {
-            border-radius: 16px;
-            background: linear-gradient(165deg, var(--white) 55%, var(--gray-100));
-            box-shadow: var(--card-shadow);
-        }
-        .timeline-content:hover {
-            transform: translateX(6px) translateY(-2px);
-            box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--glow-blue);
-        }
-        .timeline-date {
-            display: inline-block;
-            font-family: var(--mono-font);
-            background: var(--gray-100);
-            border: 1px solid var(--gray-300);
-            border-radius: 999px;
-            padding: 0.28rem 0.75rem;
-            margin-bottom: 0.85rem;
-        }
-
-        .skill-category, .about-info, .contact-section { border-radius: 16px; box-shadow: var(--card-shadow); }
-        .skill-category:hover { box-shadow: var(--card-shadow-hover), 0 0 0 1px var(--glow-blue); }
-        a:focus-visible, button:focus-visible, .nav-links a:focus-visible {
-            outline: 3px solid var(--accent);
-            outline-offset: 3px;
-            border-radius: 6px;
-        }
-        #theme-toggle:hover { box-shadow: 0 8px 20px var(--glow-blue); }
-
-        @media (max-width: 768px) {
-            .hero::before { inset: -1rem -0.5rem; }
-            .project-card:hover, .timeline-content:hover { transform: none; }
-            .project-card { padding: 1.5rem; }
-            .timeline-content { padding: 1.5rem; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .project-card, .timeline-dot.active { animation: none !important; animation-delay: 0s !important; }
-            .project-card:hover, .timeline-content:hover, .tag:hover { transform: none; }
-        }
-
-        /* Footer sits inside .container, so pull its background out to the
-           container edges and pad the inner content back in line with the
-           rest of the page. */
-        .footer { margin-left: -40px; margin-right: -40px; }
-        .footer-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; }
-        @media (max-width: 768px) {
-            .footer { margin-left: -20px; margin-right: -20px; }
-            .footer-inner { padding: 0 20px; }
-        }
-        @media (max-width: 480px) {
-            .footer { margin-left: -16px; margin-right: -16px; }
-            .footer-inner { padding: 0 16px; }
-        }
     </style>
 </head>
 <body>
@@ -721,9 +495,8 @@
             <div class="hero">
                 <div class="hero-content">
                     <h1>Samrath "Sami" Singh</h1>
-                    <p class="tagline">Independent software engineer and tech creator, Melbourne</p>
+                    <p class="tagline">Full-Stack Developer & Software Engineer</p>
                     <em>// I build websites, apps, and games</em>
-                    <p style="color: var(--gray-700); line-height: 1.7; max-width: 560px; margin-bottom: 1.5rem;">I am in Year 9 and I build open source dev tools, 3D and spatial web apps, custom electronics and indie games. I registered my ABN at 14. Most of my code is on GitHub as Sami9889, and I stream on Twitch as samithecoder988 on weekends.</p>
                     <div class="social-links">
                         <a href="mailto:hello@sami-s.dev" aria-label="Send email">Email</a>
                         <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" aria-label="Visit GitHub profile">GitHub</a>
@@ -732,237 +505,31 @@
                         <a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer" aria-label="Watch on Twitch">Twitch</a>
                     </div>
                 </div>
-                <aside class="hero-glance">
-                    <h3>The short version</h3>
-                    <ul>
-                        <li>Coding since <strong>2022</strong></li>
-                        <li><strong>44</strong> public repos on GitHub</li>
-                        <li><strong>Year 9</strong> in Melbourne, building after hours</li>
-                        <li>ABN <strong>72 925 087 373</strong>, registered at 14</li>
-                        <li class="glance-available">Available for work</li>
-                    </ul>
-                </aside>
-            </div>
-
-            <div class="page-header" style="margin-top: 1rem;">
-                <h2>Things I am building</h2>
-                <p class="page-subtitle">The big stuff I am working on right now.</p>
-            </div>
-
-            <div class="projects-grid">
-                <article class="project-card">
-                    <p class="project-date">What if a CPU was just logic chips?</p>
-                    <h3>CPU64</h3>
-                    <p>I designed a 64 bit computer out of 74 series logic chips in KiCad. No processor off the shelf. The logic chips are the processor. The mainboard is 404 x 641 mm and 6 layers, and it will cost about US$2,000 to get made.</p>
-                    <p>It runs its own instruction set and its own OS, with 16 MB of SRAM on the CPU side. There is a second board too, a 404 x 650 mm carrier with a Pi module on it, but that is only there for IO like display, USB and networking. The CPU64 does the actual computing.</p>
-                    <p><strong>Where it is at:</strong> design finished. Fabrication is next, and the quotes are being reviewed by a PCB maker right now.</p>
-                    <div class="project-tags"><span class="tag">KiCad</span><span class="tag">74 series logic</span><span class="tag">Custom ISA</span></div>
-                    <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">Free to use. No licence fee, no catch.</p>
-                    <h3>NEXUS ENGINE</h3>
-                    <p>My own game engine. I got sick of engines that charge you once your game does well, so I built one that is free to use. The source stays closed, the installers are public.</p>
-                    <p>The graphics run on a C++ software rasterizer I wrote myself, so it does not need a big GPU to draw a scene. Version 1.0.0 is out with installers for Windows, macOS and Linux.</p>
-                    <p><strong>Where it is at:</strong> v1.0.0 is public on GitHub. I keep working on it and ship new builds when they are ready.</p>
-                    <div class="project-tags"><span class="tag">C++</span><span class="tag">Game engine</span><span class="tag">Windows, macOS, Linux</span></div>
-                    <div class="project-links"><a href="https://github.com/Sami9889/NEXUS" target="_blank" rel="noopener noreferrer">Get NEXUS</a></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">Every pixel drawn by the CPU.</p>
-                    <h3>Software Rasterizer</h3>
-                    <p>I wrote a 3D renderer in C++ that does everything on the CPU. No GPU, no graphics library doing the hard part for me. Triangles, lighting, shadows and water, all worked out in my own code.</p>
-                    <p>The water is opaque and looks like actual water, not see through plastic. I would rather the file be big and the render look right than small and ugly. Quality over file size, every time.</p>
-                    <p><strong>Where it is at:</strong> it is the graphics core inside NEXUS ENGINE, and I keep pushing how good it can look.</p>
-                    <div class="project-tags"><span class="tag">C++</span><span class="tag">Graphics</span><span class="tag">From scratch</span></div>
-                    <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">Ask it something. It answers properly.</p>
-                    <h3>The Gremlin</h3>
-                    <p>My Slack bot in Hack Club. It lives in my channel and answers questions in the thread. A few short lines, a real take, no dodging the question with a joke.</p>
-                    <p>It runs on free models through GitHub Actions, so it costs me nothing to keep online. The admin commands are locked to me. Nobody else can change how it behaves.</p>
-                    <p><strong>Where it is at:</strong> live in Hack Club Slack and answering questions now.</p>
-                    <div class="project-tags"><span class="tag">Slack</span><span class="tag">GitHub Actions</span><span class="tag">Hack Club</span></div>
-                    <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-                </article>
-            </div>
-
-            <p style="text-align: center; color: var(--gray-600); margin-top: 2rem;">Everything else I make is on <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">GitHub</a>.</p>
-
-            <div class="page-header" style="margin-top: 3rem;">
-                <h2>Updates</h2>
-                <p class="page-subtitle">What I have been doing lately, newest first.</p>
-            </div>
-
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot active"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">December 2026</div>
-                        <h3>CPU64 quotes under review</h3>
-                        <p>The mainboard and carrier board quotes are with a PCB maker for review. If the numbers work, fabrication is the next step. This is the part where it stops being a file and starts being a computer.</p>
-                        <div class="timeline-tags"><span class="tag">CPU64</span><span class="tag">Hardware</span></div>
+                <aside class="hero-stats">
+                    <h3>At a glance</h3>
+                    <div class="stat-item">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">Years coding, since 2022</span>
                     </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">December 2026</div>
-                        <h3>NEXUS ENGINE installers are public</h3>
-                        <p>Version 1.0.0 is up on GitHub with installers for Windows, macOS and Linux. Free to use. If you make a game with it, I want to see it.</p>
-                        <div class="timeline-tags"><span class="tag">NEXUS ENGINE</span><span class="tag">Release</span></div>
+                    <div class="stat-item">
+                        <span class="stat-number">44</span>
+                        <span class="stat-label">Public repos on GitHub</span>
                     </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">December 2026</div>
-                        <h3>The Gremlin is answering questions</h3>
-                        <p>My Slack bot is live in Hack Club. Ask it something in my channel and it answers in the thread, properly, in a few lines. It runs on free models, so it stays online without costing me anything.</p>
-                        <div class="timeline-tags"><span class="tag">The Gremlin</span><span class="tag">Hack Club</span></div>
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Businesses I run</span>
                     </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">October 2026</div>
-                        <h3>CPU64 mainboard design finished</h3>
-                        <p>Rev 1.0 of the CPU64 mainboard was finished in KiCad on 31 October 2026. A 64 bit computer built from 74 series logic chips, designed board by board. After that it became about getting it made.</p>
-                        <div class="timeline-tags"><span class="tag">CPU64</span><span class="tag">KiCad</span></div>
+                    <div class="stat-item">
+                        <span class="stat-number">ABN</span>
+                        <span class="stat-label">72 925 087 373</span>
                     </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">2026</div>
-                        <h3>Streaming on weekends</h3>
-                        <p>I stream on Twitch as samithecoder988 on Saturdays and Sundays, usually 6pm to 8pm Melbourne time. Mostly building things and playing games. Come say hi.</p>
-                        <div class="timeline-tags"><span class="tag">Twitch</span><span class="tag">Weekends</span></div>
+                    <div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 2px solid var(--gray-200);">
+                        <p style="font-size: 0.85rem; color: var(--gray-600); margin: 0 0 0.5rem 0;">Status</p>
+                        <p style="font-size: 0.95rem; color: var(--success); font-weight: 600; margin: 0;">
+                            <span style="display: inline-block; width: 8px; height: 8px; background: var(--success); border-radius: 50%; margin-right: 6px;"></span>
+                            Available for Work
+                        </p>
                     </div>
-                </div>
-            </div>
-
-            <div class="page-header" style="margin-top: 3rem;">
-                <h2>How CPU64 actually works</h2>
-                <p class="page-subtitle">No processor off the shelf. The logic chips are the processor.</p>
-            </div>
-
-            <p style="color: var(--gray-700); line-height: 1.7; max-width: 760px; margin: 0 auto 2rem;">Most computers have one chip in the middle doing the thinking. CPU64 does not. I designed the thinking part myself, out of 74 series logic chips, the same family of chips people built computers from before processors came in one package. It is slower than a modern PC and I know that. That was never the point. The point is I can point at every part of it and say what it does, because I put it there.</p>
-
-            <div class="projects-grid">
-                <article class="project-card">
-                    <p class="project-date">The maths</p>
-                    <h3>Logic chips do the work</h3>
-                    <p>Adding, comparing, deciding what happens next. All of it happens in plain logic chips wired together on the board. There is no hidden processor helping. If CPU64 works out an answer, the chips on that board worked it out.</p>
-                    <div class="project-tags"><span class="tag">74 series</span><span class="tag">64 bit</span></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">The software</p>
-                    <h3>Its own instruction set</h3>
-                    <p>CPU64 does not run Windows, Linux or normal PC programs. It has its own instruction set, which means software has to be written for this CPU and nothing else. It runs its own OS. That sounds like a limitation. It is also the whole idea.</p>
-                    <div class="project-tags"><span class="tag">Custom ISA</span><span class="tag">Own OS</span></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">Memory and screen</p>
-                    <h3>16 MB of SRAM, 320 x 240 out</h3>
-                    <p>The CPU side has 16 MB of SRAM. The picture it puts out is 320 x 240 over VGA. Small numbers compared to a phone. Plenty for the games and programs I want to write for it, and every byte of it is accounted for.</p>
-                    <div class="project-tags"><span class="tag">16 MB SRAM</span><span class="tag">VGA</span></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">The second board</p>
-                    <h3>The Pi only handles IO</h3>
-                    <p>There is a carrier board, 404 x 650 mm, with a Pi module on it. It handles the boring modern stuff like USB, HDMI and Ethernet. It does not run the computer. CPU64 is the main computer. The Pi is just how it talks to the outside world.</p>
-                    <div class="project-tags"><span class="tag">Carrier board</span><span class="tag">USB, HDMI, Ethernet</span></div>
-                </article>
-            </div>
-
-            <p style="text-align: center; color: var(--gray-600); margin-top: 2rem;">The mainboard is 404 x 641 mm, 6 layers, design finished 31 October 2026. It will cost about US$2,000 to get made. Fabrication quotes are under review now. It is designed, not built yet, and I will not pretend otherwise.</p>
-
-            <div class="page-header" style="margin-top: 3rem;">
-                <h2>What NEXUS does</h2>
-                <p class="page-subtitle">A game engine that does not charge you for using it.</p>
-            </div>
-
-            <div class="projects-grid">
-                <article class="project-card">
-                    <p class="project-date">The price</p>
-                    <h3>Free to use</h3>
-                    <p>Big engines are free right up until your game makes money, then they want a cut or a licence fee. NEXUS ENGINE is free to use, full stop. I built it for people who want to make a game without paying for the tool first. The source stays closed. The installers are public.</p>
-                    <div class="project-tags"><span class="tag">Free to use</span><span class="tag">Closed source</span></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">The graphics</p>
-                    <h3>Runs without a big GPU</h3>
-                    <p>The graphics run on a C++ software rasterizer I wrote from scratch. The CPU draws the scene, so you do not need an expensive graphics card to make or play something. My own PC is old and small. If it runs well for me, it runs well for most people.</p>
-                    <div class="project-tags"><span class="tag">C++</span><span class="tag">Software rasterizer</span></div>
-                </article>
-
-                <article class="project-card">
-                    <p class="project-date">Get it</p>
-                    <h3>Windows, macOS and Linux</h3>
-                    <p>Version 1.0.0 is out now with installers for Windows, macOS and Linux. Download it, make something, tell me what broke. That feedback is how it gets better.</p>
-                    <div class="project-tags"><span class="tag">v1.0.0</span><span class="tag">3 platforms</span></div>
-                    <div class="project-links"><a href="https://github.com/Sami9889/NEXUS" target="_blank" rel="noopener noreferrer">Get NEXUS on GitHub</a></div>
-                </article>
-            </div>
-
-            <div class="page-header" style="margin-top: 3rem;">
-                <h2>My setup</h2>
-                <p class="page-subtitle">Everything on this page was made on this.</p>
-                <p style="font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; margin-top: 1.25rem;">Yes, the PC sucks. But it works fine.</p>
-            </div>
-
-            <div class="about-content">
-                <div class="about-text">
-                    <p>My PC is an HP EliteDesk 800 G1 small form factor machine. It is an old office computer, not a gaming rig. The processor is an i5-4590, it has 16 GB of DDR3 RAM, and storage is a 500 GB hard drive, not an SSD. It runs Windows 10.</p>
-                    <p>There are two low profile graphics cards in it, a GT 730 and a Radeon R5 430, because that is what fits in the case. It is slow sometimes. Renders take a while. I work around it.</p>
-                    <p>I also use an iPad for calls and for SSH into my machines when I am not at my desk. That is the whole setup. No studio, no expensive gear. If the work is good, it is not because the computer was.</p>
-                </div>
-                <aside class="about-info">
-                    <h3>The machine</h3>
-                    <div class="info-item"><span class="info-label">PC</span><span class="info-value">HP EliteDesk 800 G1 SFF</span></div>
-                    <div class="info-item"><span class="info-label">CPU</span><span class="info-value">Intel Core i5-4590</span></div>
-                    <div class="info-item"><span class="info-label">RAM</span><span class="info-value">16 GB DDR3</span></div>
-                    <div class="info-item"><span class="info-label">Graphics</span><span class="info-value">GT 730, Radeon R5 430</span></div>
-                    <div class="info-item"><span class="info-label">Storage</span><span class="info-value">500 GB hard drive</span></div>
-                    <div class="info-item"><span class="info-label">OS</span><span class="info-value">Windows 10</span></div>
-                    <div class="info-item"><span class="info-label">Also</span><span class="info-value">iPad, for calls and SSH</span></div>
-                </aside>
-            </div>
-
-            <div class="page-header" style="margin-top: 3rem;">
-                <h2>Work with me</h2>
-                <p class="page-subtitle">I take on real jobs, and I do them properly.</p>
-            </div>
-
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I build websites and web apps, Minecraft plugins, and API integrations. I also do technical support and troubleshooting when something is broken and nobody knows why.</p>
-                    <p>How it works: you tell me what you need, I give you a quote before I start, and there are no surprise costs after. When I hand the work over, it comes with docs that explain how it works, so you are not stuck guessing or paying me again just to use it.</p>
-                    <p>I am a registered business with an ABN, so invoices are done properly. I fit the work around school and I still deliver on time. If I cannot do something, I will tell you straight instead of wasting your time.</p>
-                    <div class="social-links">
-                        <a href="mailto:hello@sami-s.dev" aria-label="Email Sami about a job">Email hello@sami-s.dev</a>
-                    </div>
-                </div>
-                <aside class="about-info">
-                    <h3>Elsewhere</h3>
-                    <div class="info-item"><span class="info-label">GitHub</span><span class="info-value"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">Sami9889</a></span></div>
-                    <div class="info-item"><span class="info-label">Twitch</span><span class="info-value"><a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer">samithecoder988</a></span></div>
-                    <div class="info-item"><span class="info-label">Streams</span><span class="info-value">Sat and Sun, 6pm to 8pm Melbourne</span></div>
-                    <div class="info-item"><span class="info-label">Discord</span><span class="info-value">sami9889</span></div>
-                    <div class="info-item"><span class="info-label">Email</span><span class="info-value"><a href="mailto:hello@sami-s.dev">hello@sami-s.dev</a></span></div>
                 </aside>
             </div>
         </main>
@@ -971,35 +538,33 @@
             <div class="page-header">
                 <h2>About Me</h2>
                 <p class="page-subtitle">Just a kid from Point Cook who likes building things with code</p>
-                <p class="section-tldr">Samrath "Sami" Singh, 15, independent software engineer and tech creator from Point Cook, Melbourne. Year 9, ABN since 14.</p>
+                <p class="section-tldr">Samrath "Sami" Singh is a 15-year-old full-stack developer from Point Cook, VIC, running multiple businesses while studying.</p>
             </div>
             
             <div class="about-content">
                 <div class="about-text">
-                    <p>I am Samrath "Sami" Singh. I live in Point Cook, Melbourne, and I am in Year 9. I build software and electronics, and I registered my own ABN at 14 so I could do it properly as a business.</p>
+                    <p>I'm Samrath "Sami" Singh, a developer from Point Cook, VIC. I build websites, apps, and systems for real clients. At age 14, I registered my own ABN and started my first business.</p>
                     
-                    <p>Day to day that means open source dev tools, 3D and spatial web apps, custom electronics and indie games. Right now the big ones are CPU64, a computer I designed from logic chips, and NEXUS ENGINE, my free to use game engine.</p>
+                    <p>I design 3D models for 3DPrintzAU, build custom Minecraft plugins, and make web apps through Procoders Coding Service. I test what I build and fix it when it breaks.</p>
                     
-                    <p>I test what I build and fix it when it breaks. If I make something for you, I write down how it works so you are not guessing later.</p>
+                    <p>Before I build anything, I work out what you actually need. Then I test it properly and write clear docs, so you are not left guessing how it works.</p>
                     
-                    <p>I go to Point Cook College and I am moving to Homestead Senior Secondary College for Year 10. My code is on GitHub as Sami9889 and I stream on Twitch as samithecoder988 on Saturdays and Sundays, usually 6pm to 8pm Melbourne time.</p>
-
-                    <p>None of this is built on a fancy setup. My PC is an old HP EliteDesk small form factor machine, an i5-4590 with 16 GB of RAM. It is slow, it is loud about it, and everything on this page was still made on it. Good tools help. They are not the point.</p>
+                    <p>I'm in Year 9 (age 15) at Point Cook College, running my businesses and doing freelance work at the same time. Next year I am going to Homestead Senior Secondary College for Year 10.</p>
                     
                     <div style="margin-top: 1.5rem; padding: 1.5rem; background: var(--gray-100); border-radius: 8px;">
-                        <h3 style="margin-bottom: 1rem;">How I work</h3>
+                        <h3 style="margin-bottom: 1rem;">What I Bring to Your Projects</h3>
                         <ul style="list-style: none; padding: 0;">
                             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--gray-300);">
-                                <strong>I ask first:</strong> I work out what you actually need before I start building.
+                                <strong>Requirements Analysis:</strong> I take the time to understand what you actually need, not just what you think you need.
                             </li>
                             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--gray-300);">
-                                <strong>I test it:</strong> I run what I build, break it on purpose, then fix it.
+                                <strong>System Testing:</strong> I test things properly, functionality, integration, and edge cases, so stuff does not break later.
                             </li>
                             <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--gray-300);">
-                                <strong>I write it down:</strong> clear docs, so you can use the thing without asking me every time.
+                                <strong>Documentation:</strong> I write clear docs and guides so you or your team aren't left guessing how something works.
                             </li>
                             <li style="padding: 0.5rem 0;">
-                                <strong>I stick around:</strong> if something breaks after I hand it over, I help fix it.
+                                <strong>Client Support:</strong> I stick around after delivery to help with fixes, questions, or improvements.
                             </li>
                         </ul>
                     </div>
@@ -1024,14 +589,6 @@
                         <span class="info-value">72 925 087 373</span>
                     </div>
                     <div class="info-item">
-                        <span class="info-label">My PC</span>
-                        <span class="info-value">HP EliteDesk, i5-4590, 16 GB RAM</span>
-                    </div>
-                    <div class="info-item">
-                        <span class="info-label">GitHub</span>
-                        <span class="info-value">Sami9889</span>
-                    </div>
-                    <div class="info-item">
                         <span class="info-label">Availability</span>
                         <span class="info-value">Open to Work</span>
                     </div>
@@ -1043,19 +600,25 @@
             <div class="page-header">
                 <h2>What I Work With</h2>
                 <p class="page-subtitle">The tools I use to build real projects.</p>
-                <p class="section-tldr">HTML, CSS, JavaScript, Python, PHP, C++, KiCad, REST APIs and Cloudflare Workers. The stuff I actually use every week.</p>
+                <p class="section-tldr">Proficient in HTML, CSS, JavaScript, Python, PHP, REST APIs, Cloudflare Workers, and 3D design.</p>
             </div>
             
             <div class="skills-grid">
                 <article class="skill-category">
-                    <h3>Programming Languages</h3>
+                    <h3><span aria-hidden="true">💻</span> Programming Languages</h3>
                     <ul class="skill-list">
-                        <li>HTML & CSS</li>
-                        <li>JavaScript</li>
-                        <li>Python</li>
-                        <li>PHP</li>
-                        <li>JSON & YAML</li>
+                        <li>🌐 HTML & CSS</li>
+                        <li>⚡ JavaScript</li>
+                        <li>🐍 Python</li>
+                        <li>🐘 PHP</li>
+                        <li>📋 JSON & YAML</li>
                     </ul>
+                    <div class="skill-progress">
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill advanced" data-progress="90"></div>
+                        </div>
+                        <div class="skill-level advanced">Proficient - 90%</div>
+                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -1065,15 +628,21 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3>Web & APIs</h3>
+                    <h3><span aria-hidden="true">🌐</span> Web & APIs</h3>
                     <ul class="skill-list">
-                        <li>REST APIs</li>
-                        <li>WebSockets</li>
-                        <li>HTTP/HTTPS Protocols</li>
-                        <li>Bootstrap Framework</li>
-                        <li>Cloudflare Workers</li>
-                        <li>NGINX</li>
+                        <li>🔌 REST APIs</li>
+                        <li>📡 WebSockets</li>
+                        <li>🔐 HTTP/HTTPS Protocols</li>
+                        <li>🎨 Bootstrap Framework</li>
+                        <li>☁️ Cloudflare Workers</li>
+                        <li>⚙️ NGINX</li>
                     </ul>
+                    <div class="skill-progress">
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill advanced" data-progress="85"></div>
+                        </div>
+                        <div class="skill-level advanced">Proficient - 85%</div>
+                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -1083,15 +652,21 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3>Development Tools</h3>
+                    <h3><span aria-hidden="true">🛠️</span> Development Tools</h3>
                     <ul class="skill-list">
-                        <li>Visual Studio Code</li>
-                        <li>GitHub & Git</li>
-                        <li>Postman (API Testing)</li>
-                        <li>Replit Online IDE</li>
-                        <li>FTP & cPanel</li>
-                        <li>Markdown</li>
+                        <li>📝 Visual Studio Code</li>
+                        <li>🔗 GitHub & Git</li>
+                        <li>📮 Postman (API Testing)</li>
+                        <li>💡 Replit Online IDE</li>
+                        <li>📁 FTP & cPanel</li>
+                        <li>📄 Markdown</li>
                     </ul>
+                    <div class="skill-progress">
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill intermediate" data-progress="80"></div>
+                        </div>
+                        <div class="skill-level">Experienced - 80%</div>
+                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -1101,14 +676,20 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3>Infrastructure & Security</h3>
+                    <h3><span aria-hidden="true">🔒</span> Infrastructure & Security</h3>
                     <ul class="skill-list">
-                        <li>Cloudflare DNS & SSL</li>
-                        <li>Data Privacy Principles</li>
-                        <li>Access Controls</li>
-                        <li>Cybersecurity Basics</li>
-                        <li>Windows, macOS, iOS, Linux</li>
+                        <li>☁️ Cloudflare DNS & SSL</li>
+                        <li>🛡️ Data Privacy Principles</li>
+                        <li>🔑 Access Controls</li>
+                        <li>🔐 Cybersecurity Basics</li>
+                        <li>💻 Windows, macOS, iOS, Linux</li>
                     </ul>
+                    <div class="skill-progress">
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="70"></div>
+                        </div>
+                        <div class="skill-level">Competent - 70%</div>
+                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -1118,14 +699,20 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3>Data & Databases</h3>
+                    <h3><span aria-hidden="true">💾</span> Data & Databases</h3>
                     <ul class="skill-list">
-                        <li>SQL Queries</li>
-                        <li>JSON & YAML Data</li>
-                        <li>CSV Handling</li>
-                        <li>Data Analysis</li>
-                        <li>Performance Metrics</li>
+                        <li>📊 SQL Queries</li>
+                        <li>📋 JSON & YAML Data</li>
+                        <li>📈 CSV Handling</li>
+                        <li>📉 Data Analysis</li>
+                        <li>⚡ Performance Metrics</li>
                     </ul>
+                    <div class="skill-progress">
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill" data-progress="75"></div>
+                        </div>
+                        <div class="skill-level">Competent - 75%</div>
+                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -1135,15 +722,21 @@
                 </article>
                 
                 <article class="skill-category">
-                    <h3>Professional Skills</h3>
+                    <h3><span aria-hidden="true">🎯</span> Professional Skills</h3>
                     <ul class="skill-list">
-                        <li>Requirements Gathering</li>
-                        <li>System Testing</li>
-                        <li>Technical Documentation</li>
-                        <li>Client Support</li>
-                        <li>Agile Methodologies</li>
-                        <li>Problem Solving</li>
+                        <li>📝 Requirements Gathering</li>
+                        <li>🧪 System Testing</li>
+                        <li>📚 Technical Documentation</li>
+                        <li>💬 Client Support</li>
+                        <li>🔄 Agile Methodologies</li>
+                        <li>🧩 Problem Solving</li>
                     </ul>
+                    <div class="skill-progress">
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress-fill intermediate" data-progress="85"></div>
+                        </div>
+                        <div class="skill-level">Experienced - 85%</div>
+                    </div>
                     <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--gray-300);">
                         <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.5rem;">Examples:</p>
                         <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
@@ -1701,7 +1294,7 @@ The more details you provide, the better I can understand your needs and provide
         </section>
 
         <footer class="footer">
-            <div class="footer-inner">
+            <div style="max-width: 1200px; margin: 0 auto;">
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; text-align: left;">
                     <div>
                         <h3 style="margin-bottom: 1rem; font-size: 1.2rem; color: var(--black); font-weight: 600;">Samrath Singh</h3>
@@ -1713,18 +1306,18 @@ The more details you provide, the better I can understand your needs and provide
                     <div>
                         <h3 style="margin-bottom: 1rem; font-size: 1.2rem; color: var(--black); font-weight: 600;">Legal</h3>
                         <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                            <a href="/privacy.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Privacy Policy</a>
-                            <a href="/terms.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Terms of Service</a>
+                            <a href="/privacy.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Privacy Policy</a>
+                            <a href="/terms.html" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Terms of Service</a>
                         </div>
                     </div>
                     
                     <div>
                         <h3 style="margin-bottom: 1rem; font-size: 1.2rem; color: var(--black); font-weight: 600;">Links</h3>
                         <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                            <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">GitHub Projects</a>
-                            <a href="https://www.linkedin.com/in/samrath-singh-400705297" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">LinkedIn</a>
-                            <a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Twitch</a>
-                            <a href="https://www.dubby.gg/discount/SAMI9889?ref=doihgpyc" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 0;">Dubby, code SAMI9889 for 10% off</a>
+                            <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">GitHub Projects</a>
+                            <a href="https://www.linkedin.com/in/samrath-singh-400705297" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">LinkedIn</a>
+                            <a href="https://www.twitch.tv/samithecoder988" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Twitch</a>
+                            <a href="https://www.dubby.gg/discount/SAMI9889?ref=doihgpyc" target="_blank" rel="noopener noreferrer" style="color: var(--gray-600); text-decoration: none; transition: color 0.3s; font-size: 0.9rem; padding: 0.5rem 1rem;">Dubby, code SAMI9889 for 10% off</a>
                         </div>
                     </div>
                 </div>
