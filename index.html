@@ -543,37 +543,102 @@
                 <article class="project-card">
                     <p class="project-date">What if a CPU was just logic chips?</p>
                     <h3>CPU64</h3>
-                    <p>I designed a 64 bit computer out of 74 series logic chips in KiCad. The mainboard is 404 x 641 mm, 6 layers, about US$2,000 to get made. It has its own instruction set and its own OS. The Pi on the carrier board is only there for IO. The design is done. Getting it fabricated is the next step.</p>
+                    <p>I designed a 64 bit computer out of 74 series logic chips in KiCad. No processor off the shelf. The logic chips are the processor. The mainboard is 404 x 641 mm and 6 layers, and it will cost about US$2,000 to get made.</p>
+                    <p>It runs its own instruction set and its own OS, with 16 MB of SRAM on the CPU side. There is a second board too, a 404 x 650 mm carrier with a Pi module on it, but that is only there for IO like display, USB and networking. The CPU64 does the actual computing.</p>
+                    <p><strong>Where it is at:</strong> design finished. Fabrication is next, and the quotes are being reviewed by a PCB maker right now.</p>
                     <div class="project-tags"><span class="tag">KiCad</span><span class="tag">74 series logic</span><span class="tag">Custom ISA</span></div>
                     <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
                 </article>
 
                 <article class="project-card">
-                    <p class="project-date">What if Unity did not cost anything?</p>
+                    <p class="project-date">Free to use. No licence fee, no catch.</p>
                     <h3>NEXUS ENGINE</h3>
-                    <p>My own game engine. It is free to use and the graphics run on a C++ software rasterizer I wrote, so you do not need a big GPU. Installers are out for Windows, macOS and Linux.</p>
+                    <p>My own game engine. I got sick of engines that charge you once your game does well, so I built one that is free to use. The source stays closed, the installers are public.</p>
+                    <p>The graphics run on a C++ software rasterizer I wrote myself, so it does not need a big GPU to draw a scene. Version 1.0.0 is out with installers for Windows, macOS and Linux.</p>
+                    <p><strong>Where it is at:</strong> v1.0.0 is public on GitHub. I keep working on it and ship new builds when they are ready.</p>
                     <div class="project-tags"><span class="tag">C++</span><span class="tag">Game engine</span><span class="tag">Windows, macOS, Linux</span></div>
                     <div class="project-links"><a href="https://github.com/Sami9889/NEXUS" target="_blank" rel="noopener noreferrer">Get NEXUS</a></div>
                 </article>
 
                 <article class="project-card">
-                    <p class="project-date">What if the CPU drew every pixel?</p>
+                    <p class="project-date">Every pixel drawn by the CPU.</p>
                     <h3>Software Rasterizer</h3>
-                    <p>I wrote a 3D renderer in C++ that does everything on the CPU. No GPU. The water looks like actual water, not see through plastic. I care about how it looks more than how small the file is.</p>
+                    <p>I wrote a 3D renderer in C++ that does everything on the CPU. No GPU, no graphics library doing the hard part for me. Triangles, lighting, shadows and water, all worked out in my own code.</p>
+                    <p>The water is opaque and looks like actual water, not see through plastic. I would rather the file be big and the render look right than small and ugly. Quality over file size, every time.</p>
+                    <p><strong>Where it is at:</strong> it is the graphics core inside NEXUS ENGINE, and I keep pushing how good it can look.</p>
                     <div class="project-tags"><span class="tag">C++</span><span class="tag">Graphics</span><span class="tag">From scratch</span></div>
                     <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
                 </article>
 
                 <article class="project-card">
-                    <p class="project-date">What if a Slack bot actually answered?</p>
+                    <p class="project-date">Ask it something. It answers properly.</p>
                     <h3>The Gremlin</h3>
-                    <p>My Slack bot in Hack Club. Ask it something and it gives you a proper answer in the thread, a few lines, no joke instead of an answer. It runs on free models through GitHub Actions. Only I can run the admin commands.</p>
+                    <p>My Slack bot in Hack Club. It lives in my channel and answers questions in the thread. A few short lines, a real take, no dodging the question with a joke.</p>
+                    <p>It runs on free models through GitHub Actions, so it costs me nothing to keep online. The admin commands are locked to me. Nobody else can change how it behaves.</p>
+                    <p><strong>Where it is at:</strong> live in Hack Club Slack and answering questions now.</p>
                     <div class="project-tags"><span class="tag">Slack</span><span class="tag">GitHub Actions</span><span class="tag">Hack Club</span></div>
                     <div class="project-links"><a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer">GitHub</a></div>
                 </article>
             </div>
 
             <p style="text-align: center; color: var(--gray-600); margin-top: 2rem;">Everything else I make is on <a href="https://github.com/Sami9889" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">GitHub</a>.</p>
+
+            <div class="page-header" style="margin-top: 3rem;">
+                <h2>Updates</h2>
+                <p class="page-subtitle">What I have been doing lately, newest first.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot active"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">December 2026</div>
+                        <h3>CPU64 quotes under review</h3>
+                        <p>The mainboard and carrier board quotes are with a PCB maker for review. If the numbers work, fabrication is the next step. This is the part where it stops being a file and starts being a computer.</p>
+                        <div class="timeline-tags"><span class="tag">CPU64</span><span class="tag">Hardware</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">December 2026</div>
+                        <h3>NEXUS ENGINE installers are public</h3>
+                        <p>Version 1.0.0 is up on GitHub with installers for Windows, macOS and Linux. Free to use. If you make a game with it, I want to see it.</p>
+                        <div class="timeline-tags"><span class="tag">NEXUS ENGINE</span><span class="tag">Release</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">December 2026</div>
+                        <h3>The Gremlin is answering questions</h3>
+                        <p>My Slack bot is live in Hack Club. Ask it something in my channel and it answers in the thread, properly, in a few lines. It runs on free models, so it stays online without costing me anything.</p>
+                        <div class="timeline-tags"><span class="tag">The Gremlin</span><span class="tag">Hack Club</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">October 2026</div>
+                        <h3>CPU64 mainboard design finished</h3>
+                        <p>Rev 1.0 of the CPU64 mainboard was finished in KiCad on 31 October 2026. A 64 bit computer built from 74 series logic chips, designed board by board. After that it became about getting it made.</p>
+                        <div class="timeline-tags"><span class="tag">CPU64</span><span class="tag">KiCad</span></div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2026</div>
+                        <h3>Streaming on weekends</h3>
+                        <p>I stream on Twitch as samithecoder988 on Saturdays and Sundays, usually 6pm to 8pm Melbourne time. Mostly building things and playing games. Come say hi.</p>
+                        <div class="timeline-tags"><span class="tag">Twitch</span><span class="tag">Weekends</span></div>
+                    </div>
+                </div>
+            </div>
         </main>
 
         <section class="page" id="about">
@@ -591,7 +656,9 @@
                     
                     <p>I test what I build and fix it when it breaks. If I make something for you, I write down how it works so you are not guessing later.</p>
                     
-                    <p>I go to Point Cook College and I am moving to Homestead Senior Secondary College for Year 10. My code is on GitHub as Sami9889 and I stream on Twitch as samithecoder988 on Saturdays and Sundays.</p>
+                    <p>I go to Point Cook College and I am moving to Homestead Senior Secondary College for Year 10. My code is on GitHub as Sami9889 and I stream on Twitch as samithecoder988 on Saturdays and Sundays, usually 6pm to 8pm Melbourne time.</p>
+
+                    <p>None of this is built on a fancy setup. My PC is an old HP EliteDesk small form factor machine, an i5-4590 with 16 GB of RAM. It is slow, it is loud about it, and everything on this page was still made on it. Good tools help. They are not the point.</p>
                     
                     <div style="margin-top: 1.5rem; padding: 1.5rem; background: var(--gray-100); border-radius: 8px;">
                         <h3 style="margin-bottom: 1rem;">How I work</h3>
@@ -629,6 +696,14 @@
                     <div class="info-item">
                         <span class="info-label">ABN</span>
                         <span class="info-value">72 925 087 373</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">My PC</span>
+                        <span class="info-value">HP EliteDesk, i5-4590, 16 GB RAM</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">GitHub</span>
+                        <span class="info-value">Sami9889</span>
                     </div>
                     <div class="info-item">
                         <span class="info-label">Availability</span>
